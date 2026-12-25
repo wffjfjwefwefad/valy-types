@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valy Types: fixes your typing as you go</title>
+<meta name="description" content="A small free Windows app that fixes typos, grammar slips and punctuation while you type.">
+<meta property="og:title" content="Valy Types">
+<meta property="og:description" content="Fixes typos, grammar slips and punctuation while you type. Free, for Windows.">
+<meta property="og:image" content="https://wffjfjwefwefad.github.io/valy-types/logo.png">
+<link rel="icon" href="logo.png">
+<style>
+  :root { color-scheme: dark; --page:#0b0b0b; --card:#191919; --ink:#efefef; --soft:#a6a6a6; --line:#303030; --blue:#257de0; --blue-up:#338ced; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--page); color:var(--ink); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:72px 24px 80px; }
+  header { display:grid; grid-template-columns:148px 1fr; gap:32px; align-items:center; }
+  header img { width:148px; height:148px; border-radius:32px; }
+  h1 { font-size:clamp(40px,7vw,60px); line-height:1.05; letter-spacing:-.02em; margin:0 0 10px; font-weight:650; }
+  h2 { font-size:24px; margin:0 0 16px; font-weight:650; }
+  p { margin:0 0 14px; max-width:62ch; }
+  .lead { font-size:20px; color:var(--soft); margin:0; }
+  .get { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; margin:36px 0 56px; }
+  .button { background:var(--blue); color:#fff; text-decoration:none; font-weight:600; font-size:18px; padding:14px 28px; border-radius:10px; }
+  .button:hover { background:#1b64be; }
+  a { color:var(--blue-up); }
+  a:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+  .soft { color:var(--soft); font-size:15px; }
+  section { margin-top:56px; }
+  dl { margin:0; border-top:1px solid var(--line); }
+  dl div { display:grid; grid-template-columns:1fr 1fr; gap:24px; padding:13px 0; border-bottom:1px solid var(--line); }
+  dt { color:var(--soft); font-family:Consolas, monospace; font-size:16px; overflow-wrap:anywhere; }
+  dd { margin:0; }
+  figure { margin:0; } figure img { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:12px; }
+  figcaption { color:var(--soft); font-size:15px; margin-top:10px; }
+  ol { margin:0; padding-left:22px; } li { margin-bottom:8px; max-width:62ch; }
+  @media (max-width:560px) { main { padding-top:40px; } header { grid-template-columns:1fr; gap:20px; } header img { width:104px; height:104px; border-radius:24px; } dl div { grid-template-columns:1fr; gap:2px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Valy Types logo" width="148" height="148">
+    <div>
+      <h1>Valy Types</h1>
+      <p class="lead">Fixes your typos while you type, in Discord, your browser and almost any other Windows app.</p>
+    </div>
+  </header>
+
+  <div class="get">
+    <a class="button" href="https://github.com/wffjfjwefwefad/valy-types/releases/latest/download/Valy-Types.zip">Download for Windows</a>
+    <span class="soft">Free. Windows 10 or 11, 64-bit, with English installed.</span>
+  </div>
+
+  <section style="margin-top:0">
+    <h2>What it fixes</h2>
+    <dl>
+      <div><dt>i dont knwo waht youre typign</dt><dd>I don't know what you're typing</dd></div>
+      <div><dt>soooo goood</dt><dd>So good</dd></div>
+      <div><dt>got this form my freind</dt><dd>Got this from my friend</dd></div>
+      <div><dt>yes i tried it but it broke</dt><dd>Yes, I tried it, but it broke</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>It learns your mistakes</h2>
+    <p>Fix the same typo by hand twice and it does it for you from then on. The stats page shows which mistakes you make most and which keys you slip on.</p>
+    <figure>
+      <img src="stats.png" alt="The stats page: words typed, accuracy, most common mistakes and kinds of mistake" width="1040" height="652">
+      <figcaption>The stats page, with made-up numbers.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>How to install</h2>
+    <ol>
+      <li>Download the zip, right-click it and choose <b>Extract All</b>.</li>
+      <li>Open <b>Valy Types.exe</b>.</li>
+      <li>Windows may say it protected your PC, because the app isn't signed. If you're happy to run it, click <b>More info</b>, then <b>Run anyway</b>.</li>
+    </ol>
+    <p class="soft" style="margin-top:14px">If it changes something it shouldn't, press Ctrl+Z right away and it won't make that fix again.</p>
+  </section>
+
+  <section>
+    <h2>Your privacy</h2>
+    <p>It has to see what you type to fix it. That happens on your PC only: it never goes online, leaves password boxes alone, and never saves full sentences. It does save your mistakes, learned words and totals on your PC.</p>
+  </section>
+</main>
+</body>
+</html>
